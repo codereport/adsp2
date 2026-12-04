@@ -88,5 +88,11 @@
     "guest": "Ben Deane",
     "title": "C++ Algorithms & Profiling with Ben Deane (Part 4)",
     "url": "/2022/05/20/Episode-78.html"
+  },
+  "anthropic": {
+    "episode": 315,
+    "guest": "Robert Leahy",
+    "title": "Databases & Catching Up with Rob Leahy",
+    "url": "/2026/12/04/Episode-315.html"
   }
 }

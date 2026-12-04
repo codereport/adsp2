@@ -16,7 +16,8 @@
     "lseg",
     "christie",
     "cadence",
-    "quantlab"
+    "quantlab",
+    "anthropic"
   ],
   "companies": {
     "adobe": {
@@ -24,6 +25,14 @@
       "logo": "company/adobe.svg",
       "url": "https://www.adobe.com/",
       "guests": ["Sean Parent", "Dave Abrahams"]
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "logo": "company/anthropic.svg",
+      "logo_base_url": "/assets/img/",
+      "url": "https://www.anthropic.com/",
+      "dark_invert": true,
+      "guests": ["Robert Leahy"]
     },
     "apple": {
       "name": "Apple",
@@ -184,7 +193,7 @@
     "Phineas Porter": { "company": "jump-trading", "languages": ["q"] },
     "Ray": { "company": "nvidia", "languages": ["cpp", "cuda"] },
     "Richard Feldman": { "company": "", "languages": ["elm", "roc", "rust"] },
-    "Robert Leahy": { "company": "lseg", "languages": ["cpp"] },
+    "Robert Leahy": { "company": "anthropic", "languages": ["cpp"] },
     "Sean Baxter": { "company": "nvidia", "languages": ["cpp", "cuda", "rust"] },
     "Sean Parent": { "company": "adobe", "languages": ["cpp", "rust"] },
     "Simon Peyton Jones": { "company": "epic-games", "languages": ["haskell"] },
