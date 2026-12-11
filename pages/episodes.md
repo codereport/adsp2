@@ -20,7 +20,7 @@ List of all episodes.
       <h2 id="stats-at-a-glance">At a glance</h2>
       <div class="episode-stat-cards">
         <div class="episode-stat-card">
-          <strong>316</strong><span>episodes listed</span>
+          <strong>317</strong><span>episodes listed</span>
         </div>
         <div class="episode-stat-card">
           <strong>177h 48m</strong><span>total listening time</span>
@@ -140,12 +140,12 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </span>
             <strong>38%</strong>
           </div>
-          <div class="guest-share-row" aria-label="2026: 16 of 49 episodes, 32.7 percent">
+          <div class="guest-share-row" aria-label="2026: 17 of 50 episodes, 34.0 percent">
             <span>2026</span>
             <span class="guest-share-track">
-              <span class="guest-share-fill" style="width: 32.7%"></span>
+              <span class="guest-share-fill" style="width: 34.0%"></span>
             </span>
-            <strong>33%</strong>
+            <strong>34%</strong>
           </div>
         </div>
       </section>
@@ -165,14 +165,14 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </tr>
           </thead>
           <tbody>
-            <tr data-guest="sean parent" data-recordings="10" data-episodes="24" data-talking-time="29000.64237180201"><td class="guest-rank">1</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Parent">Sean Parent</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/08/21/Episode-300.html" title="Company: Adobe. Latest guest episode: Sean Parent, Episode 300" aria-label="Company: Adobe. Latest guest episode: Sean Parent, Episode 300"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/adobe.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>10</td><td>24</td><td>8h03m</td></tr>
-            <tr data-guest="tristan brindle" data-recordings="5" data-episodes="11" data-talking-time="5080.617769443015"><td class="guest-rank">2</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Tristan+Brindle">Tristan Brindle</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>5</td><td>11</td><td>1h24m</td></tr>
-            <tr data-guest="zach laine" data-recordings="3" data-episodes="9" data-talking-time="12789.25165049811"><td class="guest-rank">3</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Zach+Laine">Zach Laine</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/11/20/Episode-313.html" title="Company: LSEG. Latest guest episode: Zach Laine, Episode 313" aria-label="Company: LSEG. Latest guest episode: Zach Laine, Episode 313"><img src="/assets/img/company/lseg-crest.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>3</td><td>9</td><td>3h33m</td></tr>
-            <tr data-guest="ben deane" data-recordings="4" data-episodes="8" data-talking-time="3931.4461353401916"><td class="guest-rank">4</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Ben+Deane">Ben Deane</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2023/05/26/Episode-131.html" title="Company: Intel. Latest guest episode: Ben Deane, Episode 131" aria-label="Company: Intel. Latest guest episode: Ben Deane, Episode 131"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/intel.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Haskell" title="Language: Haskell" aria-label="Language: Haskell"><img src="https://raw.githubusercontent.com/codereport/logos/main/haskell.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>4</td><td>8</td><td>1h05m</td></tr>
+            <tr data-guest="sean parent" data-recordings="10" data-episodes="24" data-talking-time="28999.925278184168"><td class="guest-rank">1</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Parent">Sean Parent</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/08/21/Episode-300.html" title="Company: Adobe. Latest guest episode: Sean Parent, Episode 300" aria-label="Company: Adobe. Latest guest episode: Sean Parent, Episode 300"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/adobe.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>10</td><td>24</td><td>8h03m</td></tr>
+            <tr data-guest="tristan brindle" data-recordings="5" data-episodes="11" data-talking-time="5080.633741216494"><td class="guest-rank">2</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Tristan+Brindle">Tristan Brindle</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>5</td><td>11</td><td>1h24m</td></tr>
+            <tr data-guest="zach laine" data-recordings="3" data-episodes="9" data-talking-time="12788.431840398414"><td class="guest-rank">3</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Zach+Laine">Zach Laine</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/11/20/Episode-313.html" title="Company: LSEG. Latest guest episode: Zach Laine, Episode 313" aria-label="Company: LSEG. Latest guest episode: Zach Laine, Episode 313"><img src="/assets/img/company/lseg-crest.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>3</td><td>9</td><td>3h33m</td></tr>
+            <tr data-guest="ben deane" data-recordings="4" data-episodes="8" data-talking-time="3931.25513454532"><td class="guest-rank">4</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Ben+Deane">Ben Deane</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2023/05/26/Episode-131.html" title="Company: Intel. Latest guest episode: Ben Deane, Episode 131" aria-label="Company: Intel. Latest guest episode: Ben Deane, Episode 131"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/intel.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Haskell" title="Language: Haskell" aria-label="Language: Haskell"><img src="https://raw.githubusercontent.com/codereport/logos/main/haskell.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>4</td><td>8</td><td>1h05m</td></tr>
             <tr data-guest="jason turner" data-recordings="3" data-episodes="7" data-talking-time="4628.870672066119"><td class="guest-rank">5</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jason+Turner">Jason Turner</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>3</td><td>7</td><td>1h17m</td></tr>
             <tr data-guest="kevlin henney" data-recordings="2" data-episodes="7" data-talking-time="8273.394241657577"><td class="guest-rank">6</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Kevlin+Henney">Kevlin Henney</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C" title="Language: C" aria-label="Language: C"><img src="https://raw.githubusercontent.com/codereport/logos/main/c.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Python" title="Language: Python" aria-label="Language: Python"><img src="https://raw.githubusercontent.com/codereport/logos/main/python.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Fortran" title="Language: Fortran" aria-label="Language: Fortran"><img src="https://raw.githubusercontent.com/codereport/logos/main/fortran.png" alt=""></a></span></span></td><td>2</td><td>7</td><td>2h17m</td></tr>
             <tr data-guest="kate gregory" data-recordings="2" data-episodes="5" data-talking-time="4171.428706782089"><td class="guest-rank">7</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Kate+Gregory">Kate Gregory</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>2</td><td>5</td><td>1h09m</td></tr>
-            <tr data-guest="marco franzreb salgado" data-recordings="2" data-episodes="5" data-talking-time="3113.1702603737504"><td class="guest-rank">8</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Marco+Franzreb+Salgado">Marco Franzreb Salgado</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>2</td><td>5</td><td>0h51m</td></tr>
+            <tr data-guest="marco franzreb salgado" data-recordings="2" data-episodes="5" data-talking-time="3113.681127605295"><td class="guest-rank">8</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Marco+Franzreb+Salgado">Marco Franzreb Salgado</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>2</td><td>5</td><td>0h51m</td></tr>
             <tr data-guest="tony van eerd" data-recordings="2" data-episodes="5" data-talking-time="4564.345024024284"><td class="guest-rank">9</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Tony+Van+Eerd">Tony Van Eerd</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2022/07/22/Episode-87.html" title="Company: Christie Digital. Latest guest episode: Tony Van Eerd, Episode 87" aria-label="Company: Christie Digital. Latest guest episode: Tony Van Eerd, Episode 87"><img src="/assets/img/company/christie.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>2</td><td>5</td><td>1h16m</td></tr>
             <tr data-guest="douglas gregor" data-recordings="1" data-episodes="5" data-talking-time="5921.103810376734"><td class="guest-rank">10</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Doug+Gregor">Douglas Gregor</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2024/05/31/Episode-184.html" title="Company: Apple. Latest guest episode: Douglas Gregor, Episode 184" aria-label="Company: Apple. Latest guest episode: Douglas Gregor, Episode 184"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/apple.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Swift" title="Language: Swift" aria-label="Language: Swift"><img src="https://raw.githubusercontent.com/codereport/logos/main/swift.png" alt=""></a></span></span></td><td>1</td><td>5</td><td>1h38m</td></tr>
           </tbody>
@@ -184,16 +184,16 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             <tr data-guest="jared hoberock" data-recordings="1" data-episodes="4" data-talking-time="3003.835204108962"><td class="guest-rank">15</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jared+Hoberock">Jared Hoberock</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Python" title="Language: Python" aria-label="Language: Python"><img src="https://raw.githubusercontent.com/codereport/logos/main/python.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>4</td><td>0h50m</td></tr>
             <tr data-guest="jonathan o&#x27;connor" data-recordings="1" data-episodes="4" data-talking-time="2753.077713520105"><td class="guest-rank">16</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jonathan+O%27Connor">Jonathan O&#x27;Connor</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Java" title="Language: Java" aria-label="Language: Java"><img src="https://raw.githubusercontent.com/codereport/logos/main/java.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Ruby" title="Language: Ruby" aria-label="Language: Ruby"><img src="https://raw.githubusercontent.com/codereport/logos/main/ruby.png" alt=""></a></span></span></td><td>1</td><td>4</td><td>0h45m</td></tr>
             <tr data-guest="patricia aas" data-recordings="1" data-episodes="4" data-talking-time="1715.9842567573821"><td class="guest-rank">17</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Patricia+Aas">Patricia Aas</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>1</td><td>4</td><td>0h28m</td></tr>
-            <tr data-guest="richard feldman" data-recordings="1" data-episodes="4" data-talking-time="4063.1650802802264"><td class="guest-rank">18</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>4</td><td>1h07m</td></tr>
+            <tr data-guest="richard feldman" data-recordings="1" data-episodes="4" data-talking-time="4063.2677235026626"><td class="guest-rank">18</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>4</td><td>1h07m</td></tr>
             <tr data-guest="jf bastien" data-recordings="2" data-episodes="3" data-talking-time="807.8690613825815"><td class="guest-rank">19</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#JF+Bastien">JF Bastien</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>2</td><td>3</td><td>0h13m</td></tr>
-            <tr data-guest="jane losare-lusby" data-recordings="1" data-episodes="3" data-talking-time="1834.762565702575"><td class="guest-rank">20</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jane+Losare-Lusby">Jane Losare-Lusby</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2022/12/16/Episode-108.html" title="Company: Futurewei. Latest guest episode: Jane Losare-Lusby, Episode 108" aria-label="Company: Futurewei. Latest guest episode: Jane Losare-Lusby, Episode 108"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/futurewei.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>0h30m</td></tr>
-            <tr data-guest="jonathan müller" data-recordings="1" data-episodes="3" data-talking-time="245.60618395691617"><td class="guest-rank">21</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jonathan+M%C3%BCller">Jonathan Müller</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>0h04m</td></tr>
-            <tr data-guest="mark saroufim" data-recordings="1" data-episodes="3" data-talking-time="3729.3554622890415"><td class="guest-rank">22</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Mark+Saroufim">Mark Saroufim</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/09/18/Episode-304.html" title="Company: Core Automation. Latest guest episode: Mark Saroufim, Episode 304" aria-label="Company: Core Automation. Latest guest episode: Mark Saroufim, Episode 304"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/core-automation.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Python" title="Language: Python" aria-label="Language: Python"><img src="https://raw.githubusercontent.com/codereport/logos/main/python.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>1h02m</td></tr>
-            <tr data-guest="sean baxter" data-recordings="1" data-episodes="3" data-talking-time="4412.878171523667"><td class="guest-rank">23</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Baxter">Sean Baxter</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>1h13m</td></tr>
-            <tr data-guest="andor pénzes" data-recordings="2" data-episodes="2" data-talking-time="237.41622529550952"><td class="guest-rank">24</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Andor+P%C3%A9nzes">Andor Pénzes</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Erlang" title="Language: Erlang" aria-label="Language: Erlang"><img src="https://raw.githubusercontent.com/codereport/logos/main/erlang.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elixir" title="Language: Elixir" aria-label="Language: Elixir"><img src="https://raw.githubusercontent.com/codereport/logos/main/elixir.png" alt=""></a></span></span></td><td>2</td><td>2</td><td>0h03m</td></tr>
-            <tr data-guest="mystery speaker" data-recordings="2" data-episodes="2" data-talking-time="298.73785985768865"><td class="guest-rank">25</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#MYSTERY+SPEAKER">MYSTERY SPEAKER</a></span></span></td><td>2</td><td>2</td><td>0h04m</td></tr>
-            <tr data-guest="phil nash" data-recordings="2" data-episodes="2" data-talking-time="501.18869881898195"><td class="guest-rank">26</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Phil+Nash">Phil Nash</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Swift" title="Language: Swift" aria-label="Language: Swift"><img src="https://raw.githubusercontent.com/codereport/logos/main/swift.png" alt=""></a></span></span></td><td>2</td><td>2</td><td>0h08m</td></tr>
-            <tr data-guest="robert leahy" data-recordings="2" data-episodes="2" data-talking-time="1736.6327780203405"><td class="guest-rank">27</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Rob+Leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/04/Episode-315.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>2</td><td>2</td><td>0h28m</td></tr>
+            <tr data-guest="robert leahy" data-recordings="2" data-episodes="3" data-talking-time="1736.084516033196"><td class="guest-rank">20</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Rob+Leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/11/Episode-316.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>2</td><td>3</td><td>0h28m</td></tr>
+            <tr data-guest="jane losare-lusby" data-recordings="1" data-episodes="3" data-talking-time="1834.762565702575"><td class="guest-rank">21</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jane+Losare-Lusby">Jane Losare-Lusby</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2022/12/16/Episode-108.html" title="Company: Futurewei. Latest guest episode: Jane Losare-Lusby, Episode 108" aria-label="Company: Futurewei. Latest guest episode: Jane Losare-Lusby, Episode 108"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/futurewei.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>0h30m</td></tr>
+            <tr data-guest="jonathan müller" data-recordings="1" data-episodes="3" data-talking-time="245.60618395691617"><td class="guest-rank">22</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Jonathan+M%C3%BCller">Jonathan Müller</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>0h04m</td></tr>
+            <tr data-guest="mark saroufim" data-recordings="1" data-episodes="3" data-talking-time="3729.3554622890415"><td class="guest-rank">23</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Mark+Saroufim">Mark Saroufim</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/09/18/Episode-304.html" title="Company: Core Automation. Latest guest episode: Mark Saroufim, Episode 304" aria-label="Company: Core Automation. Latest guest episode: Mark Saroufim, Episode 304"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/core-automation.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Python" title="Language: Python" aria-label="Language: Python"><img src="https://raw.githubusercontent.com/codereport/logos/main/python.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>1h02m</td></tr>
+            <tr data-guest="sean baxter" data-recordings="1" data-episodes="3" data-talking-time="4412.878171523667"><td class="guest-rank">24</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Baxter">Sean Baxter</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>3</td><td>1h13m</td></tr>
+            <tr data-guest="andor pénzes" data-recordings="2" data-episodes="2" data-talking-time="237.41622529550952"><td class="guest-rank">25</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Andor+P%C3%A9nzes">Andor Pénzes</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Erlang" title="Language: Erlang" aria-label="Language: Erlang"><img src="https://raw.githubusercontent.com/codereport/logos/main/erlang.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elixir" title="Language: Elixir" aria-label="Language: Elixir"><img src="https://raw.githubusercontent.com/codereport/logos/main/elixir.png" alt=""></a></span></span></td><td>2</td><td>2</td><td>0h03m</td></tr>
+            <tr data-guest="mystery speaker" data-recordings="2" data-episodes="2" data-talking-time="298.73785985768865"><td class="guest-rank">26</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#MYSTERY+SPEAKER">MYSTERY SPEAKER</a></span></span></td><td>2</td><td>2</td><td>0h04m</td></tr>
+            <tr data-guest="phil nash" data-recordings="2" data-episodes="2" data-talking-time="501.18869881898195"><td class="guest-rank">27</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Phil+Nash">Phil Nash</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Swift" title="Language: Swift" aria-label="Language: Swift"><img src="https://raw.githubusercontent.com/codereport/logos/main/swift.png" alt=""></a></span></span></td><td>2</td><td>2</td><td>0h08m</td></tr>
             <tr data-guest="aaron hsu" data-recordings="1" data-episodes="2" data-talking-time="2445.2350980856427"><td class="guest-rank">28</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Aaron+Hsu">Aaron Hsu</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#APL" title="Language: APL" aria-label="Language: APL"><img src="https://raw.githubusercontent.com/codereport/logos/main/apl.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Scheme" title="Language: Scheme" aria-label="Language: Scheme"><img src="https://raw.githubusercontent.com/codereport/logos/main/scheme.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></td><td>1</td><td>2</td><td>0h40m</td></tr>
             <tr data-guest="andrei alexandrescu" data-recordings="1" data-episodes="2" data-talking-time="2341.0853200189276"><td class="guest-rank">29</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Andrei+Alexandrescu">Andrei Alexandrescu</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#D" title="Language: D" aria-label="Language: D"><img src="https://raw.githubusercontent.com/codereport/logos/main/d.png" alt=""></a></span></span></td><td>1</td><td>2</td><td>0h39m</td></tr>
             <tr data-guest="barry revzin" data-recordings="1" data-episodes="2" data-talking-time="2781.5383191541223"><td class="guest-rank">30</td><td><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Barry+Revzin">Barry Revzin</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2024/04/05/Episode-176.html" title="Company: Jump Trading. Latest guest episode: Phineas Porter, Episode 176" aria-label="Company: Jump Trading. Latest guest episode: Phineas Porter, Episode 176"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/jump-trading.webp" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></td><td>1</td><td>2</td><td>0h46m</td></tr>
@@ -248,14 +248,14 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
           <small>180 non-guest episodes</small>
         </div>
         <div class="conversation-index-card">
-          <strong>2,024</strong>
+          <strong>2,026</strong>
           <span>median words / guest</span>
-          <small>190 appearances · 136 episodes</small>
+          <small>191 appearances · 137 episodes</small>
         </div>
         <div class="conversation-index-card">
-          <strong>316</strong>
+          <strong>317</strong>
           <span>transcripts measured</span>
-          <small>Episodes 0–315</small>
+          <small>Episodes 0–316</small>
         </div>
       </div>
       <div class="conversation-index-definitions">
@@ -272,7 +272,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
           </div>
         </div>
         <div class="conversation-chart-scroll" tabindex="0" role="region" aria-label="BAF timeline">
-          <div id="baf-chart" class="baf-chart" role="img" aria-label="BAF index by non-guest episode. Episode 0: 280.9, Bryce; Episode 1: 98.4, Bryce; Episode 2: 168.8, Bryce; Episode 3: 245.8, Bryce; Episode 4: 133.4, Bryce; Episode 5: 134.5, Bryce; Episode 6: 165.9, Bryce; Episode 7: 145.2, Bryce; Episode 8: 262.6, Bryce; Episode 9: 187.6, Bryce; Episode 10: 95.5, Bryce; Episode 11: 361.1, Bryce; Episode 12: 137.1, Bryce; Episode 13: 149.3, Bryce; Episode 14: 132.5, Bryce; Episode 15: 180.5, Bryce; Episode 16: 168.2, Bryce; Episode 19: 278.5, Bryce; Episode 20: 68.7, Bryce; Episode 21: 86.1, Bryce; Episode 22: 115.4, Bryce; Episode 23: 116.9, Bryce; Episode 25: 157.4, Bryce; Episode 33: 141.0, Bryce; Episode 34: 169.6, Bryce; Episode 35: 107.0, Bryce; Episode 36: 100.8, Bryce; Episode 37: 426.8, Bryce; Episode 41: 45.8, Bryce; Episode 42: 87.9, Bryce; Episode 43: 88.1, Bryce; Episode 44: 150.4, Bryce; Episode 45: 81.1, Bryce; Episode 46: 65.3, Bryce; Episode 47: 169.0, Bryce; Episode 50: 94.4, Bryce; Episode 51: 269.4, Bryce; Episode 52: 93.7, Bryce; Episode 53: 76.4, Bryce; Episode 54: 103.4, Bryce; Episode 55: 59.5, Bryce; Episode 56: 50.0, Bryce; Episode 57: 73.5, Bryce; Episode 60: 53.2, Bryce; Episode 61: 93.5, Bryce; Episode 62: 117.2, Bryce; Episode 63: 51.5, Bryce; Episode 64: 53.7, Bryce; Episode 65: 39.9, Bryce; Episode 66: 42.2, Bryce; Episode 67: 99.2, Bryce; Episode 70: 43.1, Bryce; Episode 71: 102.3, Bryce; Episode 72: 62.3, Bryce; Episode 79: 160.7, Bryce; Episode 80: 139.4, Bryce; Episode 81: 174.9, Bryce; Episode 82: 99.5, Bryce; Episode 83: 87.5, Bryce; Episode 88: 163.9, Bryce; Episode 89: 50.0, Bryce; Episode 90: 77.4, Bryce; Episode 91: 118.8, Bryce; Episode 96: 104.1, Bryce; Episode 100: 119.9, Bryce; Episode 101: 40.0, Bryce; Episode 102: 61.9, Bryce; Episode 109: 173.2, Bryce; Episode 110: 172.0, Bryce; Episode 111: 99.0, Bryce; Episode 112: 89.5, Bryce; Episode 115: 78.4, Bryce; Episode 116: 78.6, Bryce; Episode 122: 93.9, Bryce; Episode 123: 95.5, Bryce; Episode 124: 88.7, Bryce; Episode 128: 61.2, Bryce; Episode 129: 46.5, Bryce; Episode 132: 90.7, Bryce; Episode 135: 97.0, Bryce; Episode 142: 64.4, Bryce; Episode 143: 95.1, Bryce; Episode 144: 67.8, Bryce; Episode 145: 102.4, Bryce; Episode 146: 123.4, Bryce; Episode 147: 60.0, Bryce; Episode 149: 117.7, Bryce; Episode 150: 157.1, Bryce; Episode 151: 94.1, Bryce; Episode 164: 85.7, Bryce; Episode 165: 111.7, Bryce; Episode 166: 73.6, Bryce; Episode 167: 535.2, Bryce; Episode 169: 108.4, Bryce; Episode 170: 386.3, Bryce; Episode 171: 309.4, Bryce; Episode 173: 74.2, Bryce; Episode 174: 95.1, Bryce; Episode 175: 63.7, Bryce; Episode 177: 121.9, Bryce; Episode 178: 186.9, Bryce; Episode 185: 582.0, Bryce; Episode 186: 912.8, Bryce; Episode 187: 65.6, Bryce; Episode 188: 54.3, Bryce; Episode 189: 114.4, Bryce; Episode 199: 49.7, Bryce; Episode 201: 101.1, Ben; Episode 208: 101.1, Ben; Episode 209: 121.3, Ben; Episode 210: 95.6, Ben; Episode 211: 0.0, Solo; Episode 212: 215.8, Bryce; Episode 213: 176.4, Bryce; Episode 214: 112.1, Ben; Episode 215: 118.3, Ben; Episode 216: 112.9, Ben; Episode 217: 59.0, Ben; Episode 218: 118.0, Bryce; Episode 219: 209.7, Bryce; Episode 220: 94.3, Bryce; Episode 221: 126.9, Bryce; Episode 226: 165.3, Bryce; Episode 227: 278.3, Bryce; Episode 228: 175.0, Bryce; Episode 229: 75.3, Ben; Episode 230: 187.1, Ben; Episode 231: 137.0, Ben; Episode 233: 0.0, Solo; Episode 234: 76.7, Ben; Episode 235: 61.2, Ben; Episode 236: 122.3, Ben; Episode 238: 0.0, Solo; Episode 239: 0.0, Solo; Episode 243: 182.3, Bryce; Episode 244: 239.0, Bryce; Episode 245: 162.4, Bryce; Episode 246: 149.2, Ben; Episode 247: 150.9, Ben; Episode 248: 147.9, Ben; Episode 249: 86.7, Bryce; Episode 254: 135.0, Bryce; Episode 255: 64.2, Bryce; Episode 256: 103.0, Bryce; Episode 257: 195.0, Bryce; Episode 258: 130.8, Bryce; Episode 266: 164.6, Ben; Episode 267: 78.8, Ben; Episode 268: 73.7, Ben; Episode 269: 89.7, Bryce; Episode 270: 128.6, Bryce; Episode 271: 0.0, Solo; Episode 272: 63.8, Ben; Episode 273: 125.4, Ben; Episode 274: 96.7, Ben; Episode 275: 142.4, Bryce; Episode 276: 116.2, Bryce; Episode 277: 227.7, Bryce; Episode 278: 245.9, Bryce; Episode 279: 193.6, Bryce; Episode 280: 68.2, Ben; Episode 281: 111.5, Ben; Episode 282: 127.0, Ben; Episode 288: 173.6, Ben; Episode 289: 127.6, Ben; Episode 290: 98.6, Ben; Episode 291: 206.2, Bryce; Episode 292: 164.2, Bryce; Episode 293: 172.5, Bryce; Episode 294: 106.9, Bryce; Episode 295: 181.5, Bryce; Episode 296: 113.2, Ben; Episode 297: 111.9, Ben; Episode 298: 140.6, Ben; Episode 299: 106.1, Bryce; Episode 301: 315.4, Bryce; Episode 305: 0.0, Solo; Episode 306: 167.4, Bryce; Episode 310: 203.8, Bryce; Episode 314: 126.2, Bryce" style="--baf-columns: 180">
+          <div id="baf-chart" class="baf-chart" role="img" aria-label="BAF index by non-guest episode. Episode 0: 280.9, Bryce; Episode 1: 98.4, Bryce; Episode 2: 168.8, Bryce; Episode 3: 245.8, Bryce; Episode 4: 133.4, Bryce; Episode 5: 134.5, Bryce; Episode 6: 165.9, Bryce; Episode 7: 145.2, Bryce; Episode 8: 262.6, Bryce; Episode 9: 187.6, Bryce; Episode 10: 95.5, Bryce; Episode 11: 361.1, Bryce; Episode 12: 137.1, Bryce; Episode 13: 149.3, Bryce; Episode 14: 132.5, Bryce; Episode 15: 180.5, Bryce; Episode 16: 168.2, Bryce; Episode 19: 278.5, Bryce; Episode 20: 68.7, Bryce; Episode 21: 86.1, Bryce; Episode 22: 115.4, Bryce; Episode 23: 116.9, Bryce; Episode 25: 157.4, Bryce; Episode 33: 141.0, Bryce; Episode 34: 169.6, Bryce; Episode 35: 107.0, Bryce; Episode 36: 100.8, Bryce; Episode 37: 426.8, Bryce; Episode 41: 45.8, Bryce; Episode 42: 87.9, Bryce; Episode 43: 88.1, Bryce; Episode 44: 150.4, Bryce; Episode 45: 81.1, Bryce; Episode 46: 65.3, Bryce; Episode 47: 169.0, Bryce; Episode 50: 94.4, Bryce; Episode 51: 269.4, Bryce; Episode 52: 93.7, Bryce; Episode 53: 76.4, Bryce; Episode 54: 103.4, Bryce; Episode 55: 59.5, Bryce; Episode 56: 50.0, Bryce; Episode 57: 73.5, Bryce; Episode 60: 53.2, Bryce; Episode 61: 93.5, Bryce; Episode 62: 117.2, Bryce; Episode 63: 51.5, Bryce; Episode 64: 53.7, Bryce; Episode 65: 39.9, Bryce; Episode 66: 42.2, Bryce; Episode 67: 99.2, Bryce; Episode 70: 43.1, Bryce; Episode 71: 102.3, Bryce; Episode 72: 62.3, Bryce; Episode 79: 160.7, Bryce; Episode 80: 139.4, Bryce; Episode 81: 174.9, Bryce; Episode 82: 99.5, Bryce; Episode 83: 87.5, Bryce; Episode 88: 163.9, Bryce; Episode 89: 50.0, Bryce; Episode 90: 77.4, Bryce; Episode 91: 118.8, Bryce; Episode 96: 104.1, Bryce; Episode 100: 119.9, Bryce; Episode 101: 40.0, Bryce; Episode 102: 61.9, Bryce; Episode 109: 173.2, Bryce; Episode 110: 172.0, Bryce; Episode 111: 99.0, Bryce; Episode 112: 89.5, Bryce; Episode 115: 78.4, Bryce; Episode 116: 78.6, Bryce; Episode 122: 93.9, Bryce; Episode 123: 95.5, Bryce; Episode 124: 88.7, Bryce; Episode 128: 61.3, Bryce; Episode 129: 46.5, Bryce; Episode 132: 90.7, Bryce; Episode 135: 97.0, Bryce; Episode 142: 64.5, Bryce; Episode 143: 95.2, Bryce; Episode 144: 68.0, Bryce; Episode 145: 102.4, Bryce; Episode 146: 123.4, Bryce; Episode 147: 60.0, Bryce; Episode 149: 117.8, Bryce; Episode 150: 157.1, Bryce; Episode 151: 94.0, Bryce; Episode 164: 85.7, Bryce; Episode 165: 111.7, Bryce; Episode 166: 73.6, Bryce; Episode 167: 535.2, Bryce; Episode 169: 108.4, Bryce; Episode 170: 386.3, Bryce; Episode 171: 309.4, Bryce; Episode 173: 74.2, Bryce; Episode 174: 95.1, Bryce; Episode 175: 63.7, Bryce; Episode 177: 121.9, Bryce; Episode 178: 186.9, Bryce; Episode 185: 582.0, Bryce; Episode 186: 912.8, Bryce; Episode 187: 65.6, Bryce; Episode 188: 54.3, Bryce; Episode 189: 114.4, Bryce; Episode 199: 49.7, Bryce; Episode 201: 101.1, Ben; Episode 208: 101.1, Ben; Episode 209: 121.3, Ben; Episode 210: 95.6, Ben; Episode 211: 0.0, Solo; Episode 212: 215.8, Bryce; Episode 213: 176.4, Bryce; Episode 214: 112.1, Ben; Episode 215: 118.3, Ben; Episode 216: 113.0, Ben; Episode 217: 59.0, Ben; Episode 218: 118.0, Bryce; Episode 219: 209.7, Bryce; Episode 220: 94.3, Bryce; Episode 221: 126.9, Bryce; Episode 226: 165.3, Bryce; Episode 227: 278.3, Bryce; Episode 228: 175.0, Bryce; Episode 229: 75.3, Ben; Episode 230: 187.1, Ben; Episode 231: 137.0, Ben; Episode 233: 0.0, Solo; Episode 234: 76.7, Ben; Episode 235: 61.2, Ben; Episode 236: 122.3, Ben; Episode 238: 0.0, Solo; Episode 239: 0.0, Solo; Episode 243: 182.3, Bryce; Episode 244: 239.0, Bryce; Episode 245: 162.4, Bryce; Episode 246: 149.2, Ben; Episode 247: 150.9, Ben; Episode 248: 147.9, Ben; Episode 249: 86.7, Bryce; Episode 254: 135.0, Bryce; Episode 255: 64.2, Bryce; Episode 256: 103.0, Bryce; Episode 257: 195.0, Bryce; Episode 258: 130.8, Bryce; Episode 266: 164.6, Ben; Episode 267: 78.8, Ben; Episode 268: 73.7, Ben; Episode 269: 89.7, Bryce; Episode 270: 128.6, Bryce; Episode 271: 0.0, Solo; Episode 272: 63.8, Ben; Episode 273: 125.4, Ben; Episode 274: 96.7, Ben; Episode 275: 142.4, Bryce; Episode 276: 116.2, Bryce; Episode 277: 227.7, Bryce; Episode 278: 245.9, Bryce; Episode 279: 193.6, Bryce; Episode 280: 68.2, Ben; Episode 281: 111.5, Ben; Episode 282: 127.0, Ben; Episode 288: 173.6, Ben; Episode 289: 127.5, Ben; Episode 290: 98.6, Ben; Episode 291: 206.2, Bryce; Episode 292: 164.1, Bryce; Episode 293: 172.5, Bryce; Episode 294: 106.9, Bryce; Episode 295: 181.5, Bryce; Episode 296: 113.2, Ben; Episode 297: 111.9, Ben; Episode 298: 140.6, Ben; Episode 299: 106.1, Bryce; Episode 301: 315.4, Bryce; Episode 305: 0.0, Solo; Episode 306: 167.4, Bryce; Episode 310: 203.8, Bryce; Episode 314: 126.2, Bryce" style="--baf-columns: 180">
             <div class="baf-column" title="Episode 0: BAF 280.9; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 28.3%"></span>
@@ -729,7 +729,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label">124</span>
             </div>
-            <div class="baf-column" title="Episode 128: BAF 61.2; Bryce">
+            <div class="baf-column" title="Episode 128: BAF 61.3; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 6.2%"></span>
               </span>
@@ -753,19 +753,19 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label"></span>
             </div>
-            <div class="baf-column" title="Episode 142: BAF 64.4; Bryce">
+            <div class="baf-column" title="Episode 142: BAF 64.5; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 6.5%"></span>
               </span>
               <span class="baf-episode-label">142</span>
             </div>
-            <div class="baf-column" title="Episode 143: BAF 95.1; Bryce">
+            <div class="baf-column" title="Episode 143: BAF 95.2; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 9.6%"></span>
               </span>
               <span class="baf-episode-label"></span>
             </div>
-            <div class="baf-column" title="Episode 144: BAF 67.8; Bryce">
+            <div class="baf-column" title="Episode 144: BAF 68.0; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 6.8%"></span>
               </span>
@@ -789,7 +789,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label">147</span>
             </div>
-            <div class="baf-column" title="Episode 149: BAF 117.7; Bryce">
+            <div class="baf-column" title="Episode 149: BAF 117.8; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 11.9%"></span>
               </span>
@@ -801,7 +801,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label"></span>
             </div>
-            <div class="baf-column" title="Episode 151: BAF 94.1; Bryce">
+            <div class="baf-column" title="Episode 151: BAF 94.0; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 9.5%"></span>
               </span>
@@ -969,7 +969,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label">215</span>
             </div>
-            <div class="baf-column" title="Episode 216: BAF 112.9; Ben">
+            <div class="baf-column" title="Episode 216: BAF 113.0; Ben">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-ben" style="--bar-height: 11.4%"></span>
               </span>
@@ -1257,7 +1257,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label"></span>
             </div>
-            <div class="baf-column" title="Episode 289: BAF 127.6; Ben">
+            <div class="baf-column" title="Episode 289: BAF 127.5; Ben">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-ben" style="--bar-height: 12.9%"></span>
               </span>
@@ -1275,7 +1275,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               </span>
               <span class="baf-episode-label"></span>
             </div>
-            <div class="baf-column" title="Episode 292: BAF 164.2; Bryce">
+            <div class="baf-column" title="Episode 292: BAF 164.1; Bryce">
               <span class="baf-bar-area">
                 <span class="baf-bar cohost-bryce" style="--bar-height: 16.5%"></span>
               </span>
@@ -1369,24 +1369,24 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               <p>180 non-guest transcripts</p>
               <dl>
                 <div><dt>Median BAF</dt><dd>112.0</dd></div>
-                <div><dt>Guest words / appearance</dt><dd>2,212</dd></div>
+                <div><dt>Guest words / appearance</dt><dd>2,216</dd></div>
               </dl>
-              <small>190 guest appearances</small>
+              <small>191 guest appearances</small>
             </article>
             <article class="cohost-index-card cohost-bryce">
               <h4><i class="cohost-swatch cohost-bryce"></i>Bryce</h4>
               <p>142 non-guest transcripts</p>
               <dl>
                 <div><dt>Median BAF</dt><dd>115.8</dd></div>
-                <div><dt>Guest words / appearance</dt><dd>2,387</dd></div>
+                <div><dt>Guest words / appearance</dt><dd>2,391</dd></div>
               </dl>
-              <small>151 guest appearances</small>
+              <small>152 guest appearances</small>
             </article>
             <article class="cohost-index-card cohost-ben">
               <h4><i class="cohost-swatch cohost-ben"></i>Ben</h4>
               <p>32 non-guest transcripts</p>
               <dl>
-                <div><dt>Median BAF</dt><dd>112.5</dd></div>
+                <div><dt>Median BAF</dt><dd>112.6</dd></div>
                 <div><dt>Guest words / appearance</dt><dd>1,342</dd></div>
               </dl>
               <small>16 guest appearances</small>
@@ -1397,6 +1397,23 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
           <summary><span id="speaker-word-counts">Words spoken by person</span></summary>
           <p class="episode-stat-note">Each bar represents all identified words in one episode; exact counts appear alongside it.</p>
           <div class="speaker-word-chart">
+            <div class="speaker-word-row" title="AI, Self-Worth &amp; Agentic Programming with Rob Leahy">
+              <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/12/11/Episode-316.html" aria-label="Episode 316">316</a>
+              <span class="speaker-word-track" role="img" aria-label="Episode 316. Conor: 1,681 words; Bryce: 3,737 words; Robert Leahy: 2,913 words; Ezra Klein (Clip): 102 words; Kazuo Ishiguro (Clip): 283 words">
+                <span class="speaker-word-segment" style="--speaker-width: 19.29%; --speaker-color: #8b1f2d" title="Conor: 1,681 words (19.3%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 42.88%; --speaker-color: #337ab7" title="Bryce: 3,737 words (42.9%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 33.42%; --speaker-color: #6f4aa8" title="Robert Leahy: 2,913 words (33.4%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 1.17%; --speaker-color: #2a8f70" title="Ezra Klein (Clip): 102 words (1.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 3.25%; --speaker-color: #b24f83" title="Kazuo Ishiguro (Clip): 283 words (3.2%)"></span>
+              </span>
+              <span class="speaker-word-values">
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,681</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>3,737</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#robert+leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/11/Episode-316.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>2,913</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #2a8f70"></i><span><span class="guest-identity"><span class="guest-display-name">Ezra Klein (Clip)</span></span></span><strong>102</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #b24f83"></i><span><span class="guest-identity"><span class="guest-display-name">Kazuo Ishiguro (Clip)</span></span></span><strong>283</strong></span>
+              </span>
+            </div>
             <div class="speaker-word-row" title="Databases &amp; Catching Up with Rob Leahy">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/12/04/Episode-315.html" aria-label="Episode 315">315</a>
               <span class="speaker-word-track" role="img" aria-label="Episode 315. Conor: 1,660 words; Bryce: 1,824 words; Robert Leahy: 2,605 words">
@@ -1407,7 +1424,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
               <span class="speaker-word-values">
                 <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,660</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,824</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#robert+leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/04/Episode-315.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>2,605</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#robert+leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/11/Episode-316.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>2,605</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="5 Years of ADSP - NVIDIA, Modal, POD GOD &amp; Predictions!">
@@ -1682,12 +1699,12 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="GPU MODE, PLs, Post AGI, Wingspan &amp; Lawn Care">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/06/26/Episode-292.html" aria-label="Episode 292">292</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 292. Conor: 2,684 words; Bryce: 3,790 words">
-                <span class="speaker-word-segment" style="--speaker-width: 41.46%; --speaker-color: #8b1f2d" title="Conor: 2,684 words (41.5%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 58.54%; --speaker-color: #337ab7" title="Bryce: 3,790 words (58.5%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 292. Conor: 2,682 words; Bryce: 3,790 words">
+                <span class="speaker-word-segment" style="--speaker-width: 41.44%; --speaker-color: #8b1f2d" title="Conor: 2,682 words (41.4%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 58.56%; --speaker-color: #337ab7" title="Bryce: 3,790 words (58.6%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,684</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,682</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>3,790</strong></span>
               </span>
             </div>
@@ -1704,23 +1721,23 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="AI Thoughts &amp; The Best Thing You Can Do for Your Career">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/06/12/Episode-290.html" aria-label="Episode 290">290</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 290. Conor: 3,012 words; Ben: 1,248 words">
-                <span class="speaker-word-segment" style="--speaker-width: 70.70%; --speaker-color: #8b1f2d" title="Conor: 3,012 words (70.7%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 29.30%; --speaker-color: #c4752e" title="Ben: 1,248 words (29.3%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 290. Conor: 3,011 words; Ben: 1,247 words">
+                <span class="speaker-word-segment" style="--speaker-width: 70.71%; --speaker-color: #8b1f2d" title="Conor: 3,011 words (70.7%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 29.29%; --speaker-color: #c4752e" title="Ben: 1,247 words (29.3%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,012</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>1,248</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,011</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>1,247</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="Ben&#x27;s Updated AI Thoughts">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/06/05/Episode-289.html" aria-label="Episode 289">289</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 289. Conor: 1,784 words; Ben: 2,470 words">
-                <span class="speaker-word-segment" style="--speaker-width: 41.94%; --speaker-color: #8b1f2d" title="Conor: 1,784 words (41.9%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 58.06%; --speaker-color: #c4752e" title="Ben: 2,470 words (58.1%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 289. Conor: 1,780 words; Ben: 2,470 words">
+                <span class="speaker-word-segment" style="--speaker-width: 41.88%; --speaker-color: #8b1f2d" title="Conor: 1,780 words (41.9%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 58.12%; --speaker-color: #c4752e" title="Ben: 2,470 words (58.1%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,784</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,780</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>2,470</strong></span>
               </span>
             </div>
@@ -1737,26 +1754,26 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="AI Takes &amp; AI Taxes">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/05/22/Episode-287.html" aria-label="Episode 287">287</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 287. Conor: 4,384 words; Bryce: 4,365 words; Marco Franzreb Salgado: 697 words">
-                <span class="speaker-word-segment" style="--speaker-width: 46.41%; --speaker-color: #8b1f2d" title="Conor: 4,384 words (46.4%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 46.21%; --speaker-color: #337ab7" title="Bryce: 4,365 words (46.2%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 7.38%; --speaker-color: #6f4aa8" title="Marco Franzreb Salgado: 697 words (7.4%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 287. Conor: 4,387 words; Bryce: 4,369 words; Marco Franzreb Salgado: 699 words">
+                <span class="speaker-word-segment" style="--speaker-width: 46.40%; --speaker-color: #8b1f2d" title="Conor: 4,387 words (46.4%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 46.21%; --speaker-color: #337ab7" title="Bryce: 4,369 words (46.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 7.39%; --speaker-color: #6f4aa8" title="Marco Franzreb Salgado: 699 words (7.4%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>4,384</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>4,365</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Marco+Franzreb+Salgado">Marco Franzreb Salgado</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></span><strong>697</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>4,387</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>4,369</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Marco+Franzreb+Salgado">Marco Franzreb Salgado</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></span><strong>699</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="GPU Profiling with NVIDIA Nsight Compute (NCU)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/05/15/Episode-286.html" aria-label="Episode 286">286</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 286. Conor: 3,090 words; Bryce: 969 words; Marco Franzreb Salgado: 2,423 words">
-                <span class="speaker-word-segment" style="--speaker-width: 47.67%; --speaker-color: #8b1f2d" title="Conor: 3,090 words (47.7%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 14.95%; --speaker-color: #337ab7" title="Bryce: 969 words (14.9%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 37.38%; --speaker-color: #6f4aa8" title="Marco Franzreb Salgado: 2,423 words (37.4%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 286. Conor: 3,089 words; Bryce: 969 words; Marco Franzreb Salgado: 2,423 words">
+                <span class="speaker-word-segment" style="--speaker-width: 47.66%; --speaker-color: #8b1f2d" title="Conor: 3,089 words (47.7%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 14.95%; --speaker-color: #337ab7" title="Bryce: 969 words (15.0%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 37.39%; --speaker-color: #6f4aa8" title="Marco Franzreb Salgado: 2,423 words (37.4%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,090</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,089</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>969</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Marco+Franzreb+Salgado">Marco Franzreb Salgado</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/05/22/Episode-287.html" title="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287" aria-label="Company: NVIDIA. Latest guest episode: Marco Franzreb Salgado, Episode 287"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/nvidia.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></span><strong>2,423</strong></span>
               </span>
@@ -1824,12 +1841,12 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="C++26 Big Ticket Items, GCC vs Clang &amp; More">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2026/04/03/Episode-280.html" aria-label="Episode 280">280</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 280. Conor: 2,051 words; Ben: 2,369 words">
-                <span class="speaker-word-segment" style="--speaker-width: 46.40%; --speaker-color: #8b1f2d" title="Conor: 2,051 words (46.4%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 53.60%; --speaker-color: #c4752e" title="Ben: 2,369 words (53.6%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 280. Conor: 2,052 words; Ben: 2,369 words">
+                <span class="speaker-word-segment" style="--speaker-width: 46.41%; --speaker-color: #8b1f2d" title="Conor: 2,052 words (46.4%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 53.59%; --speaker-color: #c4752e" title="Ben: 2,369 words (53.6%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,051</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,052</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>2,369</strong></span>
               </span>
             </div>
@@ -2606,13 +2623,13 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="Programming Paradigms and Algorithmic Thinking">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2025/01/10/Episode-216.html" aria-label="Episode 216">216</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 216. Conor: 3,063 words; Ben: 2,399 words">
-                <span class="speaker-word-segment" style="--speaker-width: 56.08%; --speaker-color: #8b1f2d" title="Conor: 3,063 words (56.1%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 43.92%; --speaker-color: #c4752e" title="Ben: 2,399 words (43.9%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 216. Conor: 3,067 words; Ben: 2,400 words">
+                <span class="speaker-word-segment" style="--speaker-width: 56.10%; --speaker-color: #8b1f2d" title="Conor: 3,067 words (56.1%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 43.90%; --speaker-color: #c4752e" title="Ben: 2,400 words (43.9%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,063</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>2,399</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,067</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #c4752e"></i><span><span class="guest-identity"><span class="guest-display-name">Ben</span></span></span><strong>2,400</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="C++ vs BQN (AoC Part 2)">
@@ -3327,15 +3344,15 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="The Roc Programming Language with Richard Feldman (Part 3)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/12/08/Episode-159.html" aria-label="Episode 159">159</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 159. Conor: 1,050 words; Bryce: 544 words; Richard Feldman: 4,415 words">
-                <span class="speaker-word-segment" style="--speaker-width: 17.47%; --speaker-color: #8b1f2d" title="Conor: 1,050 words (17.5%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 9.05%; --speaker-color: #337ab7" title="Bryce: 544 words (9.1%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 73.47%; --speaker-color: #6f4aa8" title="Richard Feldman: 4,415 words (73.5%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 159. Conor: 1,053 words; Bryce: 545 words; Richard Feldman: 4,426 words">
+                <span class="speaker-word-segment" style="--speaker-width: 17.48%; --speaker-color: #8b1f2d" title="Conor: 1,053 words (17.5%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 9.05%; --speaker-color: #337ab7" title="Bryce: 545 words (9.0%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 73.47%; --speaker-color: #6f4aa8" title="Richard Feldman: 4,426 words (73.5%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,050</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>544</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>4,415</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>1,053</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>545</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>4,426</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="The Roc Programming Language with Richard Feldman (Part 2)">
@@ -3353,15 +3370,15 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="The Roc Programming Language with Richard Feldman">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/11/24/Episode-157.html" aria-label="Episode 157">157</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 157. Conor: 2,183 words; Bryce: 499 words; Richard Feldman: 3,216 words">
-                <span class="speaker-word-segment" style="--speaker-width: 37.01%; --speaker-color: #8b1f2d" title="Conor: 2,183 words (37.0%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 157. Conor: 2,184 words; Bryce: 499 words; Richard Feldman: 3,218 words">
+                <span class="speaker-word-segment" style="--speaker-width: 37.01%; --speaker-color: #8b1f2d" title="Conor: 2,184 words (37.0%)"></span>
                 <span class="speaker-word-segment" style="--speaker-width: 8.46%; --speaker-color: #337ab7" title="Bryce: 499 words (8.5%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 54.53%; --speaker-color: #6f4aa8" title="Richard Feldman: 3,216 words (54.5%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 54.53%; --speaker-color: #6f4aa8" title="Richard Feldman: 3,218 words (54.5%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,183</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,184</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>499</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>3,216</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Richard+Feldman">Richard Feldman</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Elm" title="Language: Elm" aria-label="Language: Elm"><img src="https://raw.githubusercontent.com/codereport/logos/main/elm.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Roc" title="Language: Roc" aria-label="Language: Roc"><img src="https://raw.githubusercontent.com/codereport/logos/main/roc.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>3,218</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="The Last Strange Loop with Richard Feldman">
@@ -3431,13 +3448,13 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="Is C++ Dying (Response)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/10/13/Episode-151.html" aria-label="Episode 151">151</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 151. Conor: 3,862 words; Bryce: 2,570 words">
-                <span class="speaker-word-segment" style="--speaker-width: 60.04%; --speaker-color: #8b1f2d" title="Conor: 3,862 words (60.0%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 39.96%; --speaker-color: #337ab7" title="Bryce: 2,570 words (40.0%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 151. Conor: 3,863 words; Bryce: 2,564 words">
+                <span class="speaker-word-segment" style="--speaker-width: 60.11%; --speaker-color: #8b1f2d" title="Conor: 3,863 words (60.1%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 39.89%; --speaker-color: #337ab7" title="Bryce: 2,564 words (39.9%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,862</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>2,570</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,863</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>2,564</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="Is C++ Dying?">
@@ -3459,36 +3476,36 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="CityStrides.com, Graph Algorithms and More!">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/09/29/Episode-149.html" aria-label="Episode 149">149</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 149. Conor: 6,531 words; Bryce: 2,694 words">
-                <span class="speaker-word-segment" style="--speaker-width: 70.80%; --speaker-color: #8b1f2d" title="Conor: 6,531 words (70.8%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 29.20%; --speaker-color: #337ab7" title="Bryce: 2,694 words (29.2%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 149. Conor: 6,541 words; Bryce: 2,693 words">
+                <span class="speaker-word-segment" style="--speaker-width: 70.84%; --speaker-color: #8b1f2d" title="Conor: 6,541 words (70.8%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 29.16%; --speaker-color: #337ab7" title="Bryce: 2,693 words (29.2%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>6,531</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>2,694</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>6,541</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>2,693</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇸🇮 SRT23 - Robert Leahy on C++ in FinTech">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/09/22/Episode-148.html" aria-label="Episode 148">148</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 148. Conor: 2,236 words; Bryce: 1,429 words; Robert Leahy: 3,510 words">
-                <span class="speaker-word-segment" style="--speaker-width: 31.16%; --speaker-color: #8b1f2d" title="Conor: 2,236 words (31.2%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 19.92%; --speaker-color: #337ab7" title="Bryce: 1,429 words (19.9%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 48.92%; --speaker-color: #6f4aa8" title="Robert Leahy: 3,510 words (48.9%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 148. Conor: 2,239 words; Bryce: 1,432 words; Robert Leahy: 3,512 words">
+                <span class="speaker-word-segment" style="--speaker-width: 31.17%; --speaker-color: #8b1f2d" title="Conor: 2,239 words (31.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 19.94%; --speaker-color: #337ab7" title="Bryce: 1,432 words (19.9%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 48.89%; --speaker-color: #6f4aa8" title="Robert Leahy: 3,512 words (48.9%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,236</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,429</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Rob+Leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/04/Episode-315.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 315"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>3,510</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,239</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,432</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Rob+Leahy">Robert Leahy</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/12/11/Episode-316.html" title="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316" aria-label="Company: Anthropic. Latest guest episode: Robert Leahy, Episode 316"><img src="/assets/img/company/anthropic.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>3,512</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇸🇮 SRT23 - Parallel std::unique Revisited (on a Walk in Venice)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/09/15/Episode-147.html" aria-label="Episode 147">147</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 147. Conor: 3,720 words; Bryce: 1,657 words">
-                <span class="speaker-word-segment" style="--speaker-width: 69.18%; --speaker-color: #8b1f2d" title="Conor: 3,720 words (69.2%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 30.82%; --speaker-color: #337ab7" title="Bryce: 1,657 words (30.8%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 147. Conor: 3,724 words; Bryce: 1,657 words">
+                <span class="speaker-word-segment" style="--speaker-width: 69.21%; --speaker-color: #8b1f2d" title="Conor: 3,724 words (69.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 30.79%; --speaker-color: #337ab7" title="Bryce: 1,657 words (30.8%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,720</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,724</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,657</strong></span>
               </span>
             </div>
@@ -3516,35 +3533,35 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="🇸🇮 SRT23 - Nigeria, Here We Come! (and How Bryce Almost Died)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/08/25/Episode-144.html" aria-label="Episode 144">144</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 144. Conor: 3,536 words; Bryce: 2,744 words">
-                <span class="speaker-word-segment" style="--speaker-width: 56.31%; --speaker-color: #8b1f2d" title="Conor: 3,536 words (56.3%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 43.69%; --speaker-color: #337ab7" title="Bryce: 2,744 words (43.7%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 144. Conor: 3,541 words; Bryce: 2,744 words">
+                <span class="speaker-word-segment" style="--speaker-width: 56.34%; --speaker-color: #8b1f2d" title="Conor: 3,541 words (56.3%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 43.66%; --speaker-color: #337ab7" title="Bryce: 2,744 words (43.7%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,536</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,541</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>2,744</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇸🇮 SRT23 - Hiša Franko, Postojna, Podcasts and R">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/08/18/Episode-143.html" aria-label="Episode 143">143</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 143. Conor: 5,719 words; Bryce: 3,428 words">
-                <span class="speaker-word-segment" style="--speaker-width: 62.52%; --speaker-color: #8b1f2d" title="Conor: 5,719 words (62.5%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 37.48%; --speaker-color: #337ab7" title="Bryce: 3,428 words (37.5%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 143. Conor: 5,723 words; Bryce: 3,432 words">
+                <span class="speaker-word-segment" style="--speaker-width: 62.51%; --speaker-color: #8b1f2d" title="Conor: 5,723 words (62.5%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 37.49%; --speaker-color: #337ab7" title="Bryce: 3,432 words (37.5%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>5,719</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>3,428</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>5,723</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>3,432</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇸🇮 SRT23 - Lake Bled &amp; Bled Cake + Haskell, Rust &amp; C++">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/08/11/Episode-142.html" aria-label="Episode 142">142</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 142. Conor: 3,368 words; Bryce: 1,909 words">
-                <span class="speaker-word-segment" style="--speaker-width: 63.82%; --speaker-color: #8b1f2d" title="Conor: 3,368 words (63.8%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 36.18%; --speaker-color: #337ab7" title="Bryce: 1,909 words (36.2%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 142. Conor: 3,372 words; Bryce: 1,911 words">
+                <span class="speaker-word-segment" style="--speaker-width: 63.83%; --speaker-color: #8b1f2d" title="Conor: 3,372 words (63.8%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 36.17%; --speaker-color: #337ab7" title="Bryce: 1,911 words (36.2%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,368</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,909</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,372</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,911</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇨🇦 CppNorth Live 🇨🇦 Kate Gregory, Jessica Kerr &amp; Kristen Shaker!">
@@ -3585,15 +3602,15 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="🇬🇧 Why Sean Parent Joined Adobe">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/07/21/Episode-139.html" aria-label="Episode 139">139</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 139. Conor: 2,019 words; Bryce: 3 words; Sean Parent: 2,883 words">
-                <span class="speaker-word-segment" style="--speaker-width: 41.16%; --speaker-color: #8b1f2d" title="Conor: 2,019 words (41.2%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 139. Conor: 2,023 words; Bryce: 3 words; Sean Parent: 2,884 words">
+                <span class="speaker-word-segment" style="--speaker-width: 41.20%; --speaker-color: #8b1f2d" title="Conor: 2,023 words (41.2%)"></span>
                 <span class="speaker-word-segment" style="--speaker-width: 0.06%; --speaker-color: #337ab7" title="Bryce: 3 words (0.1%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 58.78%; --speaker-color: #6f4aa8" title="Sean Parent: 2,883 words (58.8%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 58.74%; --speaker-color: #6f4aa8" title="Sean Parent: 2,884 words (58.7%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,019</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,023</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>3</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Parent">Sean Parent</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/08/21/Episode-300.html" title="Company: Adobe. Latest guest episode: Sean Parent, Episode 300" aria-label="Company: Adobe. Latest guest episode: Sean Parent, Episode 300"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/adobe.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>2,883</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Sean+Parent">Sean Parent</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/08/21/Episode-300.html" title="Company: Adobe. Latest guest episode: Sean Parent, Episode 300" aria-label="Company: Adobe. Latest guest episode: Sean Parent, Episode 300"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/adobe.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Rust" title="Language: Rust" aria-label="Language: Rust"><img src="https://raw.githubusercontent.com/codereport/logos/main/rust.png" alt=""></a></span></span></span><strong>2,884</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="🇬🇧 Sean Parent on Val! (Part 2)">
@@ -3724,16 +3741,16 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="C++Now 2023 with Ben Deane &amp; Tristan Brindle!">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/05/19/Episode-130.html" aria-label="Episode 130">130</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 130. Conor: 2,284 words; Bryce: 631 words; Ben Deane: 2,461 words; Tristan Brindle: 266 words">
-                <span class="speaker-word-segment" style="--speaker-width: 40.48%; --speaker-color: #8b1f2d" title="Conor: 2,284 words (40.5%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 11.18%; --speaker-color: #337ab7" title="Bryce: 631 words (11.2%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 43.62%; --speaker-color: #6f4aa8" title="Ben Deane: 2,461 words (43.6%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 4.71%; --speaker-color: #2a8f70" title="Tristan Brindle: 266 words (4.7%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 130. Conor: 2,285 words; Bryce: 630 words; Ben Deane: 2,460 words; Tristan Brindle: 266 words">
+                <span class="speaker-word-segment" style="--speaker-width: 40.51%; --speaker-color: #8b1f2d" title="Conor: 2,285 words (40.5%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 11.17%; --speaker-color: #337ab7" title="Bryce: 630 words (11.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 43.61%; --speaker-color: #6f4aa8" title="Ben Deane: 2,460 words (43.6%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 4.72%; --speaker-color: #2a8f70" title="Tristan Brindle: 266 words (4.7%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,284</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>631</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Ben+Deane">Ben Deane</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2023/05/26/Episode-131.html" title="Company: Intel. Latest guest episode: Ben Deane, Episode 131" aria-label="Company: Intel. Latest guest episode: Ben Deane, Episode 131"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/intel.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Haskell" title="Language: Haskell" aria-label="Language: Haskell"><img src="https://raw.githubusercontent.com/codereport/logos/main/haskell.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></span><strong>2,461</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,285</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>630</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Ben+Deane">Ben Deane</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2023/05/26/Episode-131.html" title="Company: Intel. Latest guest episode: Ben Deane, Episode 131" aria-label="Company: Intel. Latest guest episode: Ben Deane, Episode 131"><img src="https://raw.githubusercontent.com/codereport/logos/main/company/intel.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#Haskell" title="Language: Haskell" aria-label="Language: Haskell"><img src="https://raw.githubusercontent.com/codereport/logos/main/haskell.svg" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#CUDA" title="Language: CUDA" aria-label="Language: CUDA"><img src="https://raw.githubusercontent.com/codereport/logos/main/cuda.png" alt=""></a></span></span></span><strong>2,460</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #2a8f70"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Tristan+Brindle">Tristan Brindle</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>266</strong></span>
               </span>
             </div>
@@ -3750,13 +3767,13 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="GCC 13.1 🥳 and Upcoming Conferences!">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/05/05/Episode-128.html" aria-label="Episode 128">128</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 128. Conor: 3,465 words; Bryce: 1,702 words">
-                <span class="speaker-word-segment" style="--speaker-width: 67.06%; --speaker-color: #8b1f2d" title="Conor: 3,465 words (67.1%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 32.94%; --speaker-color: #337ab7" title="Bryce: 1,702 words (32.9%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 128. Conor: 3,474 words; Bryce: 1,706 words">
+                <span class="speaker-word-segment" style="--speaker-width: 67.07%; --speaker-color: #8b1f2d" title="Conor: 3,474 words (67.1%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 32.93%; --speaker-color: #337ab7" title="Bryce: 1,706 words (32.9%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,465</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,702</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,474</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,706</strong></span>
               </span>
             </div>
             <div class="speaker-word-row" title="Flux, ChatGPT &amp; More with Tristan Brindle">
@@ -3811,12 +3828,12 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="An Algorithm Taxonomy">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/03/31/Episode-123.html" aria-label="Episode 123">123</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 123. Conor: 2,086 words; Bryce: 1,216 words">
-                <span class="speaker-word-segment" style="--speaker-width: 63.17%; --speaker-color: #8b1f2d" title="Conor: 2,086 words (63.2%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 36.83%; --speaker-color: #337ab7" title="Bryce: 1,216 words (36.8%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 123. Conor: 2,088 words; Bryce: 1,216 words">
+                <span class="speaker-word-segment" style="--speaker-width: 63.20%; --speaker-color: #8b1f2d" title="Conor: 2,088 words (63.2%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 36.80%; --speaker-color: #337ab7" title="Bryce: 1,216 words (36.8%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,086</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,088</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,216</strong></span>
               </span>
             </div>
@@ -3874,14 +3891,14 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="C++ Allocators with Zach Laine! (Part 2)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2023/02/24/Episode-118.html" aria-label="Episode 118">118</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 118. Conor: 2,115 words; Bryce: 1,334 words; Zach Laine: 2,883 words">
-                <span class="speaker-word-segment" style="--speaker-width: 33.40%; --speaker-color: #8b1f2d" title="Conor: 2,115 words (33.4%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 21.07%; --speaker-color: #337ab7" title="Bryce: 1,334 words (21.1%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 45.53%; --speaker-color: #6f4aa8" title="Zach Laine: 2,883 words (45.5%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 118. Conor: 2,123 words; Bryce: 1,332 words; Zach Laine: 2,883 words">
+                <span class="speaker-word-segment" style="--speaker-width: 33.50%; --speaker-color: #8b1f2d" title="Conor: 2,123 words (33.5%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 21.02%; --speaker-color: #337ab7" title="Bryce: 1,332 words (21.0%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 45.49%; --speaker-color: #6f4aa8" title="Zach Laine: 2,883 words (45.5%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,115</strong></span>
-                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,334</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>2,123</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>1,332</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #6f4aa8"></i><span><span class="guest-identity"><span class="guest-display-name"><a href="/tags/#Zach+Laine">Zach Laine</a></span><span class="guest-affiliation-badges"><a class="guest-affiliation-badge guest-company-badge" href="/2026/11/20/Episode-313.html" title="Company: LSEG. Latest guest episode: Zach Laine, Episode 313" aria-label="Company: LSEG. Latest guest episode: Zach Laine, Episode 313"><img src="/assets/img/company/lseg-crest.png" alt=""></a><a class="guest-affiliation-badge guest-language-badge" href="/tags/#C%2B%2B" title="Language: C++" aria-label="Language: C++"><img src="https://raw.githubusercontent.com/codereport/logos/main/cpp.png" alt=""></a></span></span></span><strong>2,883</strong></span>
               </span>
             </div>
@@ -4064,12 +4081,12 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
             </div>
             <div class="speaker-word-row" title="Rust scan (vs C++ &amp; Haskell scans)">
               <a class="speaker-word-episode" href="https://adspthepodcast.com/2022/11/04/Episode-102.html" aria-label="Episode 102">102</a>
-              <span class="speaker-word-track" role="img" aria-label="Episode 102. Conor: 3,154 words; Bryce: 776 words">
-                <span class="speaker-word-segment" style="--speaker-width: 80.25%; --speaker-color: #8b1f2d" title="Conor: 3,154 words (80.3%)"></span>
-                <span class="speaker-word-segment" style="--speaker-width: 19.75%; --speaker-color: #337ab7" title="Bryce: 776 words (19.7%)"></span>
+              <span class="speaker-word-track" role="img" aria-label="Episode 102. Conor: 3,156 words; Bryce: 776 words">
+                <span class="speaker-word-segment" style="--speaker-width: 80.26%; --speaker-color: #8b1f2d" title="Conor: 3,156 words (80.3%)"></span>
+                <span class="speaker-word-segment" style="--speaker-width: 19.74%; --speaker-color: #337ab7" title="Bryce: 776 words (19.7%)"></span>
               </span>
               <span class="speaker-word-values">
-                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,154</strong></span>
+                <span class="speaker-word-person"><i style="--speaker-color: #8b1f2d"></i><span><span class="guest-identity"><span class="guest-display-name">Conor</span></span></span><strong>3,156</strong></span>
                 <span class="speaker-word-person"><i style="--speaker-color: #337ab7"></i><span><span class="guest-identity"><span class="guest-display-name">Bryce</span></span></span><strong>776</strong></span>
               </span>
             </div>
@@ -5309,6 +5326,7 @@ Episode 239: Claude-Poisoned Dev Sipping Rocket Fuel</a>
 
 | <button type="button" class="episodes-sort" data-sort-key="number">#</button> | Title | <button type="button" class="episodes-sort" data-sort-key="duration">Duration</button> | Co-host | Release Date |
 | :-: | :---- | :------: | :-----: | :----------: |
+| 316 | [AI, Self-Worth & Agentic Programming with Rob Leahy](https://adspthepodcast.com/2026/12/11/Episode-316.html){: .episode-title .guest-purple } | — | Bryce | 2026-12-11 |
 | 315 | [Databases & Catching Up with Rob Leahy](https://adspthepodcast.com/2026/12/04/Episode-315.html){: .episode-title .guest-purple } | 28 | Bryce | 2026-12-04 |
 | 314 | [5 Years of ADSP - NVIDIA, Modal, POD GOD & Predictions!](https://adspthepodcast.com/2026/11/27/Episode-314.html){: .episode-title } | 1:01 | Bryce | 2026-11-27 |
 | 313 | [C++26 Reflection vs CRTP, AI, Kids & More with Zach Laine](https://adspthepodcast.com/2026/11/20/Episode-313.html){: .episode-title .guest-orange } | 47 | Bryce | 2026-11-20 |
